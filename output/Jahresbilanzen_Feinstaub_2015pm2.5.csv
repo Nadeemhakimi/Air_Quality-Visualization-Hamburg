@@ -1,0 +1,185 @@
+﻿"Bundesland / Messnetz";Stationscode;Stationsname;Stationsumgebung;"Art der Station";"Jahresmittelwert in µg/m³"
+UBA;DEUB030;Neuglobsow;"ländlich regional";Hintergrund;10
+UBA;DEUB029;Schmücke;"ländliches Gebiet";Hintergrund;7
+UBA;DEUB005;Waldhof;"ländliches Gebiet";Hintergrund;12
+UBA;DEUB004;Schauinsland;"ländlich regional";Hintergrund;7
+Thüringen;DETH061;Hummelshain;"ländlich abgelegen";Hintergrund;9
+Thüringen;DETH060;Zella-Mehlis;"städtisches Gebiet";Hintergrund;10
+Thüringen;DETH036;"Greiz Mollbergstr.";"städtisches Gebiet";Hintergrund;12
+Thüringen;DETH020;"Erfurt Krämpferstr.";"städtisches Gebiet";Hintergrund;11
+Sachsen-Anhalt;DEST104;"Domäne Bobbe";"ländliches Gebiet";Hintergrund;13
+Sachsen-Anhalt;DEST098;"Unterharz / Friedrichsbrunn";"ländlich regional";Hintergrund;9
+Sachsen-Anhalt;DEST077;Magdeburg/West;"städtisches Gebiet";Hintergrund;13
+Sachsen-Anhalt;DEST050;Halle/Nord;"städtisches Gebiet";Hintergrund;13
+Sachsen-Anhalt;DEST002;Burg;"vorstädtisches Gebiet";Hintergrund;12
+Sachsen;DESN092;Dresden-Winckelmannstr.;"städtisches Gebiet";Hintergrund;13
+Sachsen;DESN076;Collmberg;"ländlich abgelegen";Hintergrund;10
+Sachsen;DESN059;Leipzig-West;"vorstädtisches Gebiet";Hintergrund;12
+Schleswig-Holstein;DESH035;"Brunsbüttel-Cuxhavener Straße";"städtisches Gebiet";Hintergrund;12
+Schleswig-Holstein;DESH023;"Lübeck-St. Jürgen";"städtisches Gebiet";Hintergrund;11
+Schleswig-Holstein;DESH015;Itzehoe;"städtisches Gebiet";Hintergrund;12
+Schleswig-Holstein;DESH008;Bornhöved;"ländlich regional";Hintergrund;10
+Saarland;DESL012;Saarbrücken-City;"städtisches Gebiet";Hintergrund;12
+Rheinland-Pfalz;DERP053;Speyer-Nord;"vorstädtisches Gebiet";Hintergrund;14
+Rheinland-Pfalz;DERP028;Westerwald-Neuhäusel;"ländliches Gebiet";Hintergrund;9
+Rheinland-Pfalz;DERP022;"Bad Kreuznach-Bosenheimer Straße";"städtisches Gebiet";Hintergrund;13
+Rheinland-Pfalz;DERP019;Kaiserslautern-Rathausplatz;"städtisches Gebiet";Hintergrund;13
+Rheinland-Pfalz;DERP017;Pfälzerwald-Hortenkopf;"ländliches Gebiet";Hintergrund;8
+Rheinland-Pfalz;DERP009;Mainz-Zitadelle;"städtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW247;"Essen-Schuir (LANUV)";"vorstädtisches Gebiet";Hintergrund;13
+Nordrhein-Westfalen;DENW179;Schwerte;"städtisches Gebiet";Hintergrund;13
+Nordrhein-Westfalen;DENW114;Wuppertal-Langerfeld;"städtisches Gebiet";Hintergrund;12
+Nordrhein-Westfalen;DENW095;Münster-Geist;"städtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW094;Aachen-Burtscheid;"städtisches Gebiet";Hintergrund;11
+Nordrhein-Westfalen;DENW071;Düsseldorf-Lörick;"städtisches Gebiet";Hintergrund;13
+Nordrhein-Westfalen;DENW068;Soest-Ost;"ländlich stadtnah";Hintergrund;12
+Nordrhein-Westfalen;DENW067;Bielefeld-Ost;"städtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW064;"Simmerath (Eifel)";"ländlich regional";Hintergrund;8
+Nordrhein-Westfalen;DENW053;Köln-Chorweiler;"städtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW038;Mülheim-Styrum;"städtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW030;Wesel-Feldmark;"vorstädtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW024;Essen-Vogelheim;"städtisches Gebiet";Hintergrund;15
+Nordrhein-Westfalen;DENW022;Gelsenkirchen-Bismarck;"vorstädtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW010;Unna-Königsborn;"vorstädtisches Gebiet";Hintergrund;13
+Nordrhein-Westfalen;DENW008;Dortmund-Eving;"städtisches Gebiet";Hintergrund;14
+Nordrhein-Westfalen;DENW002;Datteln-Hagem;"vorstädtisches Gebiet";Hintergrund;15
+Niedersachsen;DENI060;Wendland;"ländliches Gebiet";Hintergrund;10
+Niedersachsen;DENI054;Hannover;"städtisches Gebiet";Hintergrund;11
+Niedersachsen;DENI043;Emsland;"vorstädtisches Gebiet";Hintergrund;12
+Niedersachsen;DENI042;Göttingen;"vorstädtisches Gebiet";Hintergrund;9
+Niedersachsen;DENI041;Weserbergland;"vorstädtisches Gebiet";Hintergrund;11
+Niedersachsen;DENI038;Osnabrück;"städtisches Gebiet";Hintergrund;11
+Niedersachsen;DENI031;Jadebusen;"ländliches Gebiet";Hintergrund;9
+Mecklenburg-Vorpommern;DEMV021;Rostock-Warnemünde;"städtisches Gebiet";Hintergrund;11
+Mecklenburg-Vorpommern;DEMV019;Güstrow;"städtisches Gebiet";Hintergrund;11
+Mecklenburg-Vorpommern;DEMV004;Gülzow;"ländliches Gebiet";Hintergrund;12
+Hamburg;DEHH059;"Hamburg Wilhelmsburg";"städtisches Gebiet";Hintergrund;14
+Hamburg;DEHH008;"Hamburg Sternschanze";"städtisches Gebiet";Hintergrund;13
+Hessen;DEHE046;"Bad Arolsen";"ländliches Gebiet";Hintergrund;11
+Hessen;DEHE022;"Wiesbaden Süd";"städtisches Gebiet";Hintergrund;12
+Hessen;DEHE013;"Kassel Mitte";"städtisches Gebiet";Hintergrund;12
+Hessen;DEHE008;"Frankfurt Ost";"städtisches Gebiet";Hintergrund;13
+Bremen;DEHB005;Bremerhaven-Hansastraße;"städtisches Gebiet";Hintergrund;10
+Bremen;DEHB002;Bremen-Ost;"städtisches Gebiet";Hintergrund;12
+Bayern;DEBY187;Oettingen/Goethestraße;"vorstädtisches Gebiet";Hintergrund;13
+Bayern;DEBY124;"Burgbernheim/Grüne Au";"ländlich regional";Hintergrund;11
+Bayern;DEBY118;Passau/Stelzhamerstraße;"städtisches Gebiet";Hintergrund;15
+Bayern;DEBY109;Andechs/Rothenfeld;"ländlich regional";Hintergrund;9
+Bayern;DEBY099;Augsburg/LfU;"vorstädtisches Gebiet";Hintergrund;13
+Bayern;DEBY089;München/Johanneskirchen;"vorstädtisches Gebiet";Hintergrund;12
+Bayern;DEBY088;Trostberg/Schwimmbadstraße;"vorstädtisches Gebiet";Hintergrund;12
+Bayern;DEBY077;Würzburg/Kopfklinik;"vorstädtisches Gebiet";Hintergrund;12
+Bayern;DEBY075;"Weiden i.d.OPf./Nikolaistraße";"städtisches Gebiet";Hintergrund;13
+Bayern;DEBY072;Tiefenbach/Altenschneeberg;"ländlich regional";Hintergrund;9
+Bayern;DEBY067;"Schwandorf/Wackersdorfer Straße";"vorstädtisches Gebiet";Hintergrund;14
+Bayern;DEBY058;Nürnberg/Muggenhof;"städtisches Gebiet";Hintergrund;14
+Bayern;DEBY052;Neu-Ulm/Gabelsbergerstraße;"städtisches Gebiet";Hintergrund;14
+Bayern;DEBY039;München/Lothstraße;"städtisches Gebiet";Hintergrund;12
+Bayern;DEBY031;"Kempten (Allgäu)/Westendstraße";"vorstädtisches Gebiet";Hintergrund;11
+Bayern;DEBY012;"Burghausen/Marktler Straße";"vorstädtisches Gebiet";Hintergrund;14
+Bayern;DEBY009;Bamberg/Löwenbrücke;"städtisches Gebiet";Hintergrund;13
+Bayern;DEBY007;Augsburg/Bourges-Platz;"städtisches Gebiet";Hintergrund;13
+Bayern;DEBY005;Aschaffenburg/Bussardweg;"vorstädtisches Gebiet";Hintergrund;12
+Bayern;DEBY004;"Kleinwallstadt/Hofstetter Straße";"vorstädtisches Gebiet";Hintergrund;13
+Bayern;DEBY002;Arzberg/Egerstraße;"vorstädtisches Gebiet";Hintergrund;13
+Baden-Württemberg;DEBW107;Tübingen;"vorstädtisches Gebiet";Hintergrund;12
+Baden-Württemberg;DEBW087;"Schwäbische Alb";"ländlich regional";Hintergrund;8
+Baden-Württemberg;DEBW084;Freiburg;"städtisches Gebiet";Hintergrund;11
+Baden-Württemberg;DEBW081;Karlsruhe-Nordwest;"städtisches Gebiet";Hintergrund;12
+Baden-Württemberg;DEBW052;Konstanz;"städtisches Gebiet";Hintergrund;12
+Baden-Württemberg;DEBW033;Pforzheim;"städtisches Gebiet";Hintergrund;12
+Baden-Württemberg;DEBW031;Schwarzwald-Süd;"ländlich regional";Hintergrund;6
+Baden-Württemberg;DEBW023;"Weil am Rhein";"vorstädtisches Gebiet";Hintergrund;12
+Baden-Württemberg;DEBW019;Ulm;"städtisches Gebiet";Hintergrund;13
+Baden-Württemberg;DEBW015;Heilbronn;"städtisches Gebiet";Hintergrund;14
+Baden-Württemberg;DEBW013;"Stuttgart-Bad Cannstatt";"städtisches Gebiet";Hintergrund;12
+Berlin;DEBE068;"Berlin Mitte";"städtisches Gebiet";Hintergrund;16
+Berlin;DEBE051;"Berlin Buch";"vorstädtisches Gebiet";Hintergrund;14
+Berlin;DEBE034;"Berlin Neukölln";"städtisches Gebiet";Hintergrund;17
+Berlin;DEBE010;"Berlin Wedding";"städtisches Gebiet";Hintergrund;15
+Brandenburg;DEBB086;Blankenfelde-Mahlow;"vorstädtisches Gebiet";Hintergrund;14
+Brandenburg;DEBB083;Spremberg;"vorstädtisches Gebiet";Hintergrund;13
+Brandenburg;DEBB067;Nauen;"vorstädtisches Gebiet";Hintergrund;13
+Brandenburg;DEBB064;Cottbus;"städtisches Gebiet";Hintergrund;14
+Brandenburg;DEBB063;Wittenberge;"vorstädtisches Gebiet";Hintergrund;10
+Brandenburg;DEBB055;"Brandenburg a.d. Havel";"vorstädtisches Gebiet";Hintergrund;13
+Brandenburg;DEBB053;"Hasenholz (Buckow)";"ländlich regional";Hintergrund;12
+Brandenburg;DEBB021;Potsdam-Zentrum;"städtisches Gebiet";Hintergrund;13
+Brandenburg;DEBB007;"Elsterwerda, 1992-2020";"vorstädtisches Gebiet";Hintergrund;14
+Rheinland-Pfalz;DERP047;Trier-Pfalzel;"vorstädtisches Gebiet";Industrie;14
+Rheinland-Pfalz;DERP003;Ludwigshafen-Mundenheim;"städtisches Gebiet";Industrie;14
+Nordrhein-Westfalen;DENW338;Duisburg-Bruckhausen;"städtisches Gebiet";Industrie;15
+Nordrhein-Westfalen;DENW181;Warstein;"städtisches Gebiet";Industrie;13
+Nordrhein-Westfalen;DENW116;"Krefeld (Hafen)";"vorstädtisches Gebiet";Industrie;14
+Nordrhein-Westfalen;DENW074;Niederzier;"ländlich stadtnah";Industrie;13
+Niedersachsen;DENI070;Salzgitter-Drütte;"ländliches Gebiet";Industrie;10
+Niedersachsen;DENI053;Südoldenburg;"vorstädtisches Gebiet";Industrie;12
+Hamburg;DEHH015;"Hamburg Veddel";"städtisches Gebiet";Industrie;14
+Bremen;DEHB013;Bremen-Hasenbüren;"ländlich regional";Industrie;11
+Baden-Württemberg;DEBW022;Kehl;"vorstädtisches Gebiet";Industrie;13
+Baden-Württemberg;DEBW005;Mannheim-Nord;"vorstädtisches Gebiet";Industrie;13
+Brandenburg;DEBB032;Eisenhüttenstadt;"vorstädtisches Gebiet";Industrie;15
+Brandenburg;DEBB029;"Schwedt (Oder)";"vorstädtisches Gebiet";Industrie;13
+Thüringen;DETH083;"Weimar Steubenstr.";"städtisches Gebiet";Verkehr;16
+Sachsen-Anhalt;DEST108;"Weißenfels/Am Krug";"städtisches Gebiet";Verkehr;13
+Sachsen-Anhalt;DEST102;Halle/Paracelsusstr.;"städtisches Gebiet";Verkehr;19
+Sachsen-Anhalt;DEST075;"Halle/Merseburger Strasse";"städtisches Gebiet";Verkehr;14
+Sachsen;DESN084;Dresden-Bergstr.;"städtisches Gebiet";Verkehr;15
+Sachsen;DESN061;Dresden-Nord;"städtisches Gebiet";Verkehr;14
+Sachsen;DESN025;Leipzig-Mitte;"städtisches Gebiet";Verkehr;15
+Schleswig-Holstein;DESH028;Ratzeburg;"städtisches Gebiet";Verkehr;12
+Schleswig-Holstein;DESH027;"Kiel-Bahnhofstr. Verk.";"städtisches Gebiet";Verkehr;14
+Schleswig-Holstein;DESH022;Flensburg;"städtisches Gebiet";Verkehr;12
+Rheinland-Pfalz;DERP046;Neuwied-Hermannstraße;"städtisches Gebiet";Verkehr;12
+Rheinland-Pfalz;DERP024;Koblenz-Friedrich-Ebert-Ring;"städtisches Gebiet";Verkehr;14
+Rheinland-Pfalz;DERP023;Worms-Hagenstraße;"städtisches Gebiet";Verkehr;15
+Rheinland-Pfalz;DERP010;Mainz-Parcusstraße;"städtisches Gebiet";Verkehr;14
+Nordrhein-Westfalen;DENW212;"Köln Turiner Straße";"städtisches Gebiet";Verkehr;16
+Nordrhein-Westfalen;DENW101;"Dortmund Steinstraße";"städtisches Gebiet";Verkehr;15
+Nordrhein-Westfalen;DENW100;"Mönchengladbach Düsseldorfer Straße";"städtisches Gebiet";Verkehr;14
+Nordrhein-Westfalen;DENW082;"Düsseldorf Corneliusstraße";"städtisches Gebiet";Verkehr;17
+Nordrhein-Westfalen;DENW043;"Essen-Ost Steeler Straße";"städtisches Gebiet";Verkehr;14
+Niedersachsen;DENI143;"Oldenburg Heiligengeistwall";"städtisches Gebiet";Verkehr;14
+Niedersachsen;DENI075;Braunschweig-Verkehr;"städtisches Gebiet";Verkehr;12
+Niedersachsen;DENI071;Barbis-Verkehr;"vorstädtisches Gebiet";Verkehr;13
+Niedersachsen;DENI068;Göttingen-Verkehr;"städtisches Gebiet";Verkehr;14
+Niedersachsen;DENI067;Osnabrück-Verkehr;"städtisches Gebiet";Verkehr;14
+Niedersachsen;DENI048;"Hannover Verkehr";"städtisches Gebiet";Verkehr;14
+Mecklenburg-Vorpommern;DEMV023;Schwerin-Obotritenring;"städtisches Gebiet";Verkehr;13
+Mecklenburg-Vorpommern;DEMV022;Rostock-Holbeinplatz;"städtisches Gebiet";Verkehr;14
+Mecklenburg-Vorpommern;DEMV020;"Rostock Am Strande";"städtisches Gebiet";Verkehr;14
+Hamburg;DEHH064;"Hamburg Kieler Straße";"städtisches Gebiet";Verkehr;17
+Hessen;DEHE063;"Heppenheim Lehrstraße";"städtisches Gebiet";Verkehr;15
+Hessen;DEHE062;"Marburg Universitätsstraße";"städtisches Gebiet";Verkehr;15
+Hessen;DEHE061;"Gießen Westanlage";"städtisches Gebiet";Verkehr;15
+Hessen;DEHE059;"Fulda Petersberger Straße";"städtisches Gebiet";Verkehr;15
+Hessen;DEHE041;"Frankfurt Friedberger Landstraße";"städtisches Gebiet";Verkehr;16
+Hessen;DEHE037;"Wiesbaden Ringkirche";"städtisches Gebiet";Verkehr;15
+Bayern;DEBY121;Oberaudorf/Inntal-Autobahn;"ländlich stadtnah";Verkehr;13
+Bayern;DEBY115;"München/Landshuter Allee";"städtisches Gebiet";Verkehr;15
+Bayern;DEBY037;München/Stachus;"städtisches Gebiet";Verkehr;14
+Bayern;DEBY035;"Lindau (Bodensee)/Friedrichshafener Straße";"städtisches Gebiet";Verkehr;13
+Bayern;DEBY028;"Kelheim/Regensburger Straße";"städtisches Gebiet";Verkehr;14
+Bayern;DEBY021;Ingolstadt/Rechbergstraße;"städtisches Gebiet";Verkehr;14
+Bayern;DEBY014;Coburg/Lossaustraße;"städtisches Gebiet";Verkehr;12
+Bayern;DEBY001;Ansbach/Residenzstraße;"städtisches Gebiet";Verkehr;13
+Baden-Württemberg;DEBW156;"Schramberg Oberndorfer Straße";"städtisches Gebiet";Verkehr;13
+Baden-Württemberg;DEBW152;"Heilbronn Weinsberger Straße-Ost";"städtisches Gebiet";Verkehr;17
+Baden-Württemberg;DEBW147;"Reutlingen Lederstraße-Ost";"städtisches Gebiet";Verkehr;16
+Baden-Württemberg;DEBW125;"Pfinztal Karlsruher Straße";"vorstädtisches Gebiet";Verkehr;14
+Baden-Württemberg;DEBW122;"Freiburg Schwarzwaldstraße";"städtisches Gebiet";Verkehr;13
+Baden-Württemberg;DEBW118;"Stuttgart Am Neckartor";"städtisches Gebiet";Verkehr;17
+Baden-Württemberg;DEBW099;"Stuttgart Arnulf-Klett-Platz";"städtisches Gebiet";Verkehr;15
+Baden-Württemberg;DEBW098;"Mannheim Friedrichsring";"städtisches Gebiet";Verkehr;15
+Baden-Württemberg;DEBW080;"Karlsruhe Reinhold-Frank-Straße";"städtisches Gebiet";Verkehr;14
+Berlin;DEBE065;"Berlin Frankfurter Allee";"städtisches Gebiet";Verkehr;19
+Brandenburg;DEBB087;"Cottbus, W.-Külz-Str.";"städtisches Gebiet";Verkehr;15
+Brandenburg;DEBB073;"Potsdam, Großbeerenstr.";"städtisches Gebiet";Verkehr;14
+Brandenburg;DEBB068;"Bernau, Lohmühlenstr.";"städtisches Gebiet";Verkehr;14
+Brandenburg;DEBB060;"Eberswalde, Breite Straße";"städtisches Gebiet";Verkehr;14
+Brandenburg;DEBB054;"Potsdam, Zeppelinstr.";"städtisches Gebiet";Verkehr;14
+Brandenburg;DEBB049;"Brandenburg, Neuendorfer Str.";"städtisches Gebiet";Verkehr;14
+Brandenburg;DEBB045;"Frankfurt (Oder), Leipziger Str.";"städtisches Gebiet";Verkehr;14
+Brandenburg;DEBB044;"Cottbus, Bahnhofstr.";"städtisches Gebiet";Verkehr;15
+
+"Quelle: Umweltbundesamt, https://www.umweltbundesamt.de/daten/luft/luftdaten/jahresbilanzen (Stand: 28.06.2018). Alle Uhrzeiten sind in der jeweils zum Messzeitpunkt gültigen Zeit (MEZ bzw. MESZ) angegeben."

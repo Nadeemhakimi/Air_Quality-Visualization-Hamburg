@@ -1,0 +1,36 @@
+Einflussfaktoren auf die Luftqualität und deren erklärbare Klassifikation mit SHAP
+Projektbeschreibung
+Dieses Projekt widmet sich der datenbasierten Analyse der Luftqualität in der Stadt Hamburg im Zeitraum von 2014 bis 2024. Ziel ist es, die Luftqualität auf Grundlage relevanter Einflussfaktoren zu bewerten und automatisiert in drei Klassen einzuordnen: „gut“, „moderat“ und „schlecht“. Dabei werden sowohl meteorologische Parameter – wie Temperatur, Niederschlag, Windgeschwindigkeit und Sonnenstunden – als auch verkehrsbezogene Kennzahlen wie die durchschnittliche tägliche Verkehrsbelastung (DTV) berücksichtigt.
+
+Zur Klassifikation kommt ein Random-Forest-Modell zum Einsatz, das mithilfe der SHAP-Methode (SHapley Additive exPlanations) erklärbar gemacht wird. Dadurch wird nicht nur eine präzise Vorhersage getroffen, sondern es wird auch transparent gemacht, welche Faktoren in welchem Ausmaß die Klassifikation beeinflussen. Damit verbindet das Projekt klassische Machine-Learning-Modelle mit moderner erklärbarer künstlicher Intelligenz (XAI).
+
+Motivation
+Die Luftqualität ist ein entscheidender Umweltfaktor mit direktem Einfluss auf die öffentliche Gesundheit. Insbesondere in Ballungsräumen wie Hamburg spielen Verkehrsaufkommen, städtische Verdichtung und klimatische Bedingungen eine zentrale Rolle für die Emission und Verteilung von Schadstoffen wie Feinstaub (PM10, PM2.5) und Stickstoffdioxid (NO2).
+
+Mit diesem Projekt wird angestrebt, datengetrieben und wissenschaftlich fundiert zu analysieren, welche konkreten Einflussfaktoren die Luftqualität besonders stark beeinflussen – und wie man diese sichtbar und nachvollziehbar machen kann. Die Verbindung von klassischer Datenanalyse mit erklärbaren KI-Methoden soll vor allem in der Umwelt- und Verkehrsplanung wertvolle Einsichten liefern und datenbasierte Entscheidungen ermöglichen.
+
+Technische Umsetzung
+In einem mehrstufigen Analyseprozess werden zunächst alle relevanten Datenquellen miteinander verknüpft. Dazu gehören CSV-Dateien zu gemessenen Luftschadstoffwerten (PM10, PM2.5, NO2) für Hamburg, Wetterdaten aus dem Meteostat-Portal sowie Daten zum Verkehrsaufkommen in der Stadt.
+
+Nach der Datenaufbereitung – inklusive Merge, Typbereinigung, Feature Engineering und One-Hot-Encoding – wird ein Klassifikationsmodell mit dem RandomForestClassifier aus Scikit-learn trainiert. Dabei erfolgt ein klassischer 80/20-Train-Test-Split, der eine objektive Bewertung der Modellleistung ermöglicht.
+
+Die erweiterte Analyse erfolgt durch den Einsatz der SHAP-Methode, die zu jedem Datensatz den Einfluss einzelner Merkmale (z. B. Temperatur, Verkehrsaufkommen, Jahreszeit) auf die jeweilige Modellentscheidung transparent darstellt. Sowohl globale Zusammenhänge (z. B. welche Faktoren haben im Durchschnitt den stärksten Einfluss?) als auch lokale Effekte (z. B. warum wurde ein bestimmter Wert als „schlecht“ klassifiziert?) werden in interaktiven Plots visualisiert.
+
+Ergebnisse
+Das trainierte Modell zeigt eine insgesamt hohe Vorhersagegüte, insbesondere in den Klassen „gut“ und „moderat“, die im Datensatz am häufigsten vertreten sind. Die Klassifikation der Luftqualität als „schlecht“ ist hingegen aufgrund der vergleichsweise geringen Anzahl an Extremwerten schwieriger.
+
+Die SHAP-Analyse zeigt deutlich, dass unter anderem die Durchschnittstemperatur, das Verkehrsaufkommen und meteorologische Variablen wie Luftdruck oder Windspitzen einen signifikanten Einfluss auf die Klassifikation haben. Interessanterweise zeigen sich auch tageszeitliche und saisonale Effekte – wie z. B. eine Zunahme schlechter Luftqualität an verkehrsreichen Tagen.
+
+Durch die Transparenz der SHAP-Werte können die Vorhersagen des Modells nicht nur validiert, sondern auch verständlich gemacht werden – ein entscheidender Aspekt für die Akzeptanz und Nutzbarkeit in der kommunalen Praxis.
+
+Anwendung und Nutzung
+Nach erfolgreicher Bereitstellung der Eingabedaten – bestehend aus Luftqualitätsmessungen (CSV), aggregierten Wetterdaten (Meteostat) und Verkehrsdichtewerten – kann das Projekt mit einem einfachen Befehl (python main.py) gestartet werden.
+
+Die Ergebnisse der Klassifikation werden direkt in der Konsole ausgegeben. Zusätzlich werden mehrere Visualisierungen generiert, darunter Zeitreihen der Schadstoffbelastung sowie SHAP Summary Plots und Waterfall Plots zur Erklärung der Modellentscheidungen.
+
+Das gesamte Projekt ist modular aufgebaut und kann problemlos auf andere Städte oder Zeiträume übertragen werden – sofern entsprechende Eingangsdaten vorliegen.
+
+Ausblick und Projektziel
+Langfristig bietet das Projekt eine fundierte Basis für datengetriebene Entscheidungsprozesse im Bereich der Umweltüberwachung und städtischen Verkehrssteuerung. Städteplaner, Umweltämter und politische Entscheidungsträger können die gewonnenen Erkenntnisse nutzen, um Maßnahmen zur Verbesserung der Luftqualität gezielter zu planen und deren Wirkung vorab zu simulieren.
+
+Denkbare Einsatzszenarien reichen von der Bewertung geplanter Fahrverbote oder Tempolimits bis hin zur Entwicklung langfristiger Strategien zur Einhaltung der Luftqualitätsrichtlinien der WHO oder des Umweltbundesamts.
